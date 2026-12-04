@@ -1,0 +1,5 @@
+No missing values: PASS
+Unique customer IDs: PASS
+Age range 18-100: PASS
+Non-negative purchase amounts: PASS
+Valid dates: PASS

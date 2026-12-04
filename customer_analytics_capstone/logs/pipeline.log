@@ -1,0 +1,10 @@
+2026-12-03 21:00:00 | INFO | Pipeline started
+2026-12-03 21:00:01 | INFO | Ingested 10025 raw rows
+2026-12-03 21:00:02 | INFO | Cleaning removed 60 rows; 9965 rows remain
+2026-12-03 21:00:03 | INFO | CHECK No missing values: PASS
+2026-12-03 21:00:03 | INFO | CHECK Unique customer IDs: PASS
+2026-12-03 21:00:03 | INFO | CHECK Age range 18-100: PASS
+2026-12-03 21:00:03 | INFO | CHECK Non-negative purchase amounts: PASS
+2026-12-03 21:00:03 | INFO | CHECK Valid dates: PASS
+2026-12-03 21:00:04 | INFO | Loaded 9965 final rows to CSV and SQLite
+2026-12-03 21:00:05 | INFO | Pipeline completed successfully

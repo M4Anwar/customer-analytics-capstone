@@ -1,0 +1,11 @@
+{
+  "raw_rows": 10025,
+  "final_rows": 9965,
+  "rows_removed": 60,
+  "unique_customers": 9965,
+  "countries": 10,
+  "total_purchase_amount": 3196425.61,
+  "average_purchase_amount": 320.77,
+  "validation_checks_passed": 5,
+  "validation_checks_total": 5
+}
